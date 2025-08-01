@@ -1,0 +1,48 @@
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+
+# Environments
+.env
+.venv/
+env/
+venv/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+
+# Test artifacts
+.coverage
+.pytest_cache/
+htmlcov/
+test/
+tests/
+
+# Logs and misc
+*.log
+*.db
+*.sqlite3
+*.sqlite3-journal
+
+# IDE/editor-specific
+.vscode/
+.idea/
+.dmypy.json
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Docs
+docs/_build/
+site/
+
+# Docker build cache
+__pypackages__/

@@ -1,3 +1,1 @@
-import json
-import logging
-from openai import OpenAI
+from fastapi import FastAPI, HTTPException
