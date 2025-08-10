@@ -6,3 +6,4 @@ FastAPI‑based microservice that:
 - Exposes endpoints for generating synonyms and managing search‑time synonym rules
 
 Built for developers looking to enhance search relevance with AI‑powered synonyms.
+test
